@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <title>Cards de Filmes</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <style>
+    :root {
+      --bg: #0f1724;
+      --card: #1f2937;
+      --text: #e6eef8;
+      --muted: #a9b3c6;
+      --accent: #ffb84d;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg), #071226 120%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 260px;
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(2,6,23,0.6);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img.poster {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card .body {
+      padding: 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.1;
+    }
+
+    /* título de favorito (desafio extra) */
+    .favorito {
+      color: gold;
+      text-shadow: 0 0 6px rgba(255,215,0,0.25);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #dce8ff;
+      margin-top: 6px;
+      flex: 1;
+    }
+
+    /* estrelas visuais (fixas) */
+    .estrelas {
+      margin-top: 10px;
+      font-size: 18px;
+      color: var(--accent);
+      letter-spacing: 3px;
+    }
+
+    /* botão simples */
+    .btn {
+      margin-top: 12px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-align: center;
+      display: inline-block;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    /* responsividade simples */
+    @media (max-width: 880px) {
+      body { padding: 20px; gap: 14px; justify-content: center; }
+      .card { width: 320px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CARD 1: Stranger Things -->
+  <div class="card">
+    <!-- salve o pôster como stranger.jpg (mesma pasta do HTML) -->
+    <img class="poster" src="1.png".jpg" alt="Stranger Things - Pôster">
+    <div class="body">
+      <h2 class="favorito">Stranger Things</h2>
+      <p class="meta">2016 • Ficção Científica / Terror</p>
+      <p class="desc">Adolescentes enfrentam forças sobrenaturais e conspirações em Hawkins, enquanto um mundo invertido ameaça a cidade.</p>
+      <div class="estrelas">⭐⭐⭐⭐⭐</div>
+      <a class="btn" href="#" aria-label="Ver Stranger Things">Ver mais</a>
+    </div>
+  </div>
+
+  <!-- CARD 2: Oppenheimer -->
+  <div class="card">
+    <!-- salve o pôster como oppenheimer.jpg -->
+    <img class="poster" src="3.png" alt="Oppenheimer - Pôster">
+    <div class="body">
+      <h2>Oppenheimer</h2>
+      <p class="meta">2023 • Biografia / Drama</p>
+      <p class="desc">A história do físico J. Robert Oppenheimer e seu papel no desenvolvimento da bomba atômica — ambição, ciência e consequências morais.</p>
+      <div class="estrelas">⭐⭐⭐⭐⭐</div>
+      <a class="btn" href="#" aria-label="Ver Oppenheimer">Ver mais</a>
+    </div>
+  </div>
+
+  <!-- CARD 3: Titanic -->
+  <div class="card">
+    <!-- salve o pôster como titanic.jpg -->
+    <img class="poster" src="2.png" alt="Titanic - Pôster">
+    <div class="body">
+      <h2>Titanic</h2>
+      <p class="meta">1997 • Romance / Drama</p>
+      <p class="desc">O épico romance entre Jack e Rose a bordo do navio Titanic — paixão, tragédia e uma viagem que virou história do cinema.</p>
+      <div class="estrelas">⭐⭐⭐⭐⭐</div>
+      <a class="btn" href="#" aria-label="Ver Titanic">Ver mais</a>
+    </div>
+  </div>
+
+</bo
